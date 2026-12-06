@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.out
+*.txt
+.vscode/
+advent_2025/level1
+advent_2025/level2
+advent_2025/level2_p2
+advent_2025/ranges.txt.save
