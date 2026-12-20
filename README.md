@@ -25,7 +25,6 @@ I use these challenges to strengthen my programming fundamentals, explore differ
 - File processing
 - Algorithm optimization
 - Debugging and error handling
-- Time and space complexity
 
 ## My Approach
 
